@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "flash",
+  "version": "${version}",
+  "name": "${displayName}",
+  "description": "Flashes as you take a screenshot.",
+  "authors": [
+    "Kessoku Tea Time",
+    "KrLite"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/flash",
+    "sources": "https://github.com/KessokuTeaTime/Flash",
+    "issues": "https://github.com/KessokuTeaTime/Flash/issues"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/flash/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "band.kessokuteatime.flash.fabric.FlashFabric"
+    ]
+  },
+  "mixins": [
+    "flash.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabricLoaderVersion}",
+    "fabric-api": ">=${fabricApiVersion}",
+    "minecraft": "${fabricMinecraftVersionRange}",
+    "java": ">=${javaVersion}"
+  }
+}

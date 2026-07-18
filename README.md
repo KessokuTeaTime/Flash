@@ -2,7 +2,7 @@
 
 # Flash
 
-**Flash** adds a flashing animation after every **in-game screenshot**(triggered by <kbd>F2</kbd>). If you need to, pressing <kbd>⌥ Left Alt (Left Option)</kbd> can clear the animation instantly.
+**Flash** adds a flashing animation after every **in-game screenshot** (triggered by <kbd>F2</kbd>). Pressing <kbd>⌥ Left Alt (Left Option)</kbd> clears the animation instantly.
 
 <br />
 <div align="center">
@@ -15,6 +15,8 @@
   </picture>
 </div>
 <br />
+
+The mod is client-side and supports **Fabric** and **NeoForge** on **Minecraft 26.2**.
 
 ## License
 

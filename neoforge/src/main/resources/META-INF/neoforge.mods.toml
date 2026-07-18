@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "${javaFmlVersionRange}"
+license = "GPL-3.0-only"
+issueTrackerURL = "https://github.com/KessokuTeaTime/Flash/issues"
+
+[[mods]]
+modId = "flash"
+version = "${version}"
+displayName = "${displayName}"
+displayURL = "https://modrinth.com/mod/flash"
+logoFile = "assets/flash/icon.png"
+authors = "Kessoku Tea Time, KrLite"
+description = "Flashes as you take a screenshot."
+
+[features.flash]
+javaVersion = "[${javaVersion},)"
+
+[[dependencies.flash]]
+modId = "neoforge"
+type = "required"
+versionRange = "${neoforgeVersionRange}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.flash]]
+modId = "minecraft"
+type = "required"
+versionRange = "${neoforgeMinecraftVersionRange}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[mixins]]
+config = "flash.mixins.json"
