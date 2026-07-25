@@ -14,7 +14,7 @@ public abstract class GuiGraphicsExtractorMixin {
 	@Inject(method = "applyCursor", at = @At("HEAD"))
 	private void flash$renderScreenshot(Window window, CallbackInfo ci) {
 		Minecraft minecraft = Minecraft.getInstance();
-		if (minecraft.level != null && minecraft.gui.screen() == null) {
+		if (minecraft.level != null && minecraft.screen == null) {
 			FlashRenderer.render((GuiGraphicsExtractor) (Object) this);
 		}
 	}
