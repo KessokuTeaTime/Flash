@@ -9,9 +9,9 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github.com/KessokuTeaTime/Flash/blob/artwork/content/night.gif?raw=true"
+      srcset="https://raw.githubusercontent.com/KessokuTeaTime/artwork/main/videos/Flash/night.gif"
      />
-    <img src="https://github.com/KessokuTeaTime/Flash/blob/artwork/content/day.gif?raw=true" />
+    <img src="https://raw.githubusercontent.com/KessokuTeaTime/artwork/main/videos/Flash/day.gif" />
   </picture>
 </div>
 <br />
