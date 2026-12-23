@@ -1,11 +1,4 @@
-# Changelog
+### Changes
 
-## 2.1.2
-
-- Updated for Minecraft 26.1 through 26.1.2.
-- Added NeoForge support through Architectury.
-- Replaced the legacy Equator and raw OpenGL renderer with Minecraft's managed screenshot and GUI rendering APIs.
-
-## 2.1.1
-
-- Adopted semantic versioning.
+- Port to Minecraft 26.1–26.1.2 on Fabric and 26.1.2 on NeoForge.
+- Fix screenshot texture uploads.

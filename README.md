@@ -16,7 +16,7 @@
 </div>
 <br />
 
-The mod is client-side and supports **Fabric** and **NeoForge** on **Minecraft 26.1 through 26.1.2**.
+Client-side only. Supports Minecraft 26.1 through 26.1.2 on Fabric and 26.1.2 on NeoForge. Fabric requires Fabric API.
 
 ## License
 
