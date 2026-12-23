@@ -1,8 +1,8 @@
 package band.kessokuteatime.flash;
 
 import band.kessokuteatime.flash.mixin.GuiGraphicsExtractorAccessor;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.vertex.VertexConsumer;
+import com.mojang.renderpearl.api.pipeline.RenderPipeline;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.navigation.ScreenRectangle;

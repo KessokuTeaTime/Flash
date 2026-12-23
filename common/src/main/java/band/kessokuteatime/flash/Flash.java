@@ -60,7 +60,7 @@ public final class Flash {
 		NativeImage copy = new NativeImage(source.format(), source.getWidth(), source.getHeight(), false);
 		copy.copyFrom(source);
 		Minecraft minecraft = Minecraft.getInstance();
-		minecraft.execute(() -> installScreenshot(minecraft, copy));
+		minecraft.schedule(() -> installScreenshot(minecraft, copy));
 	}
 
 	public static void tick(Minecraft minecraft) {
