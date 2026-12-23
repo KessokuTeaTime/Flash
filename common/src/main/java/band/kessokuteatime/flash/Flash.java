@@ -8,7 +8,6 @@ import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
-import org.lwjgl.glfw.GLFW;
 
 public final class Flash {
 	public static final String NAME = "Flash";
@@ -42,8 +41,8 @@ public final class Flash {
 	public static KeyMapping createClearKey(KeyMapping.Category category) {
 		return new KeyMapping(
 				"key.flash.clear",
-				InputConstants.Type.KEYSYM,
-				GLFW.GLFW_KEY_LEFT_ALT,
+				InputConstants.Type.KEYBOARD,
+				InputConstants.KEY_LALT,
 				category
 		);
 	}

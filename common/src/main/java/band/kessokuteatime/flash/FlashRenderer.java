@@ -62,7 +62,7 @@ public final class FlashRenderer {
 	}
 
 	private static int borderColor(Minecraft minecraft) {
-		int skyColor = ARGB.opaque(
+		int skyColor = ARGB.colorFromVector3f(
 				minecraft.gameRenderer.gameRenderState().levelRenderState.skyRenderState.skyColor
 		);
 		float brightness = Math.max(
